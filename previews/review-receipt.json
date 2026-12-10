@@ -1,0 +1,120 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      194.25,
+      21.280000686645508,
+      194.25
+    ],
+    "bounds_min": [
+      -194.25,
+      0.0,
+      -194.25
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 775.864013671875,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      10.640000343322754,
+      0.0
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 24,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 775.864013671875,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 22416,
+    "vertex_count": 11436,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 377920,
+    "path": "\\\\?\\C:\\github\\poiesis\\canberra-old-parliament-house\\dist\\canberra-old-parliament-house.10d",
+    "sha256": "c33bdc4a2e33a8ffbae49df9f3599fbbe82bf4c02d2d4e51ffb30ab924a8610d"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 185971,
+      "camera_distance_applied": 775.864013671875,
+      "camera_distance_requested": 775.864013671875,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        10.640000343322754,
+        0.0
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "ec843a5b32307fdf8aa7233cd33c67b278f62b3f8744b9f710b0ca9c5b47e640",
+      "width": 2048
+    },
+    {
+      "bytes": 137371,
+      "camera_distance_applied": 775.864013671875,
+      "camera_distance_requested": 775.864013671875,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        10.640000343322754,
+        0.0
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "7ac5779331e83c39d8bc465485f69971c82d96a96b28e84b770b95aedb84c2a2",
+      "width": 2048
+    },
+    {
+      "bytes": 148020,
+      "camera_distance_applied": 775.864013671875,
+      "camera_distance_requested": 775.864013671875,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        10.640000343322754,
+        0.0
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "65c8b009178270b6a9cc9020d5c7e732e50d56f31abba7fef55be1101a5db67b",
+      "width": 2048
+    }
+  ]
+}
