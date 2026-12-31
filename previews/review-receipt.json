@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 377920,
-    "path": "\\\\?\\C:\\github\\poiesis\\canberra-old-parliament-house\\dist\\canberra-old-parliament-house.10d",
+    "path": "\\/?/<workspace>/poiesis/canberra-old-parliament-house/dist/canberra-old-parliament-house.10d",
     "sha256": "c33bdc4a2e33a8ffbae49df9f3599fbbe82bf4c02d2d4e51ffb30ab924a8610d"
   },
   "textures": {
