@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1072704,
-    "path": "\\\\?\\C:\\github\\poiesis\\canberra-old-parliament-house\\dist\\canberra-old-parliament-house.10d",
+    "path": "canberra-old-parliament-house/dist/canberra-old-parliament-house.10d",
     "sha256": "99697aeac95e0445e8cd9d6aba2c5984aca308c4e2d7633aa177b1ced54848d2"
   },
   "textures": {
     "asset_key": "outputs/canberra-old-parliament-house.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\canberra-old-parliament-house\\dist\\canberra-old-parliament-house.hmc",
+    "hmc_path": "canberra-old-parliament-house/dist/canberra-old-parliament-house.hmc",
     "hmc_sha256": "4af7029fc52a467d55a2baccfd61528f588b3037f5801f5f3a6b28d8f1cfd754",
     "requested": 0,
     "resident": 0
